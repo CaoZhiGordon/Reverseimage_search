@@ -1,0 +1,12 @@
+pymilvus
+torch
+torchvision
+transformers>=4.35.0
+gdown
+tqdm
+Pillow
+matplotlib
+numpy
+scikit-learn
+pandas
+seaborn
